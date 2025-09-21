@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monitoramento Tempestade Solar</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="stars"></div>
+
+<h1>Monitoramento Tempestade Solar</h1>
+<div id="hora-box">--:--:--</div>
+
+<div class="dashboard">
+  <div id="kpDiv" class="card kp-low">
+    <div class="kp-header">
+      <div class="sun-icon"></div>
+      <div class="kp-index">--</div>
+    </div>
+    <div><small>Carregando...</small></div>
+    <div class="kp-scale" id="kpScale">
+      <div class="kp-bar kp0">0</div><div class="kp-bar kp1">1</div><div class="kp-bar kp2">2</div>
+      <div class="kp-bar kp3">3</div><div class="kp-bar kp4">4</div>
+      <div class="kp-bar kp5">5</div><div class="kp-bar kp6">6</div>
+      <div class="kp-bar kp7">7</div><div class="kp-bar kp8">8</div><div class="kp-bar kp9">9</div>
+    </div>
+  </div>
+
+  <div class="card"><canvas id="kpChart"></canvas></div>
+
+  <div class="card">
+    <h2>Flares Ativos</h2>
+    <div id="flares" class="event-list">Carregando...</div>
+    <h2>CMEs Recentes</h2>
+    <div id="cmes" class="event-list">Carregando...</div>
+  </div>
+
+  <div class="card" id="previsao">
+    <img id="weather-icon" src="" alt="Clima">
+    <div class="weather-info">
+      <div class="temp" id="weather-temp">--°C</div>
+      <div class="desc" id="weather-desc">Carregando...</div>
+      <div class="details" id="weather-details"></div>
+      <div class="datetime" id="weather-datetime"></div>
+    </div>
+  </div>
+</div>
+
+<audio id="alertSound">
+  <source src="https://actions.google.com/sounds/v1/alarms/beep_short.ogg" type="audio/ogg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
